@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Skills: Python, FastAPI, LangChain, LlamaIndex, CrewAI, AutoGen, Streamlit, Chroma, Qdrant, Ollama, Groq, scikit-learn, SQLite, PostgreSQL, Docker, React, Supabase, Git">
+  <defs>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pills">
+      <rect x="0" y="10" width="95" height="44" rx="22"/>
+      <rect x="109" y="10" width="105" height="44" rx="22"/>
+      <rect x="228" y="10" width="126" height="44" rx="22"/>
+      <rect x="368" y="10" width="136" height="44" rx="22"/>
+      <rect x="518" y="10" width="95" height="44" rx="22"/>
+      <rect x="627" y="10" width="105" height="44" rx="22"/>
+      <rect x="746" y="10" width="126" height="44" rx="22"/>
+      <rect x="886" y="10" width="95" height="44" rx="22"/>
+      <rect x="995" y="10" width="95" height="44" rx="22"/>
+      <rect x="0" y="68" width="95" height="44" rx="22"/>
+      <rect x="109" y="68" width="75" height="44" rx="22"/>
+      <rect x="198" y="68" width="156" height="44" rx="22"/>
+      <rect x="368" y="68" width="95" height="44" rx="22"/>
+      <rect x="477" y="68" width="136" height="44" rx="22"/>
+      <rect x="627" y="68" width="95" height="44" rx="22"/>
+      <rect x="736" y="68" width="85" height="44" rx="22"/>
+      <rect x="835" y="68" width="116" height="44" rx="22"/>
+      <rect x="965" y="68" width="65" height="44" rx="22"/>
+    </clipPath>
+  </defs>
+  <g>
+    <rect x="0" y="10" width="95" height="44" rx="22" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+    <text x="47.5" y="39" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F766E">Python</text>
+  </g>
+  <g>
+    <rect x="109" y="10" width="105" height="44" rx="22" fill="#FDE9DC" stroke="#C2410C" stroke-width="1.5"/>
+    <text x="161.5" y="39" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#C2410C">FastAPI</text>
+  </g>
+  <g>
+    <rect x="228" y="10" width="126" height="44" rx="22" fill="#FDF1D6" stroke="#B45309" stroke-width="1.5"/>
+    <text x="291" y="39" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#B45309">LangChain</text>
+  </g>
+  <g>
+    <rect x="368" y="10" width="136" height="44" rx="22" fill="#FCE7EC" stroke="#9F1239" stroke-width="1.5"/>
+    <text x="436" y="39" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#9F1239">LlamaIndex</text>
+  </g>
+  <g>
+    <rect x="518" y="10" width="95" height="44" rx="22" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+    <text x="565.5" y="39" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F766E">CrewAI</text>
+  </g>
+  <g>
+    <rect x="627" y="10" width="105" height="44" rx="22" fill="#FDE9DC" stroke="#C2410C" stroke-width="1.5"/>
+    <text x="679.5" y="39" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#C2410C">AutoGen</text>
+  </g>
+  <g>
+    <rect x="746" y="10" width="126" height="44" rx="22" fill="#FDF1D6" stroke="#B45309" stroke-width="1.5"/>
+    <text x="809" y="39" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#B45309">Streamlit</text>
+  </g>
+  <g>
+    <rect x="886" y="10" width="95" height="44" rx="22" fill="#FCE7EC" stroke="#9F1239" stroke-width="1.5"/>
+    <text x="933.5" y="39" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#9F1239">Chroma</text>
+  </g>
+  <g>
+    <rect x="995" y="10" width="95" height="44" rx="22" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+    <text x="1042.5" y="39" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F766E">Qdrant</text>
+  </g>
+  <g>
+    <rect x="0" y="68" width="95" height="44" rx="22" fill="#FDE9DC" stroke="#C2410C" stroke-width="1.5"/>
+    <text x="47.5" y="97" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#C2410C">Ollama</text>
+  </g>
+  <g>
+    <rect x="109" y="68" width="75" height="44" rx="22" fill="#FDF1D6" stroke="#B45309" stroke-width="1.5"/>
+    <text x="146.5" y="97" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#B45309">Groq</text>
+  </g>
+  <g>
+    <rect x="198" y="68" width="156" height="44" rx="22" fill="#FCE7EC" stroke="#9F1239" stroke-width="1.5"/>
+    <text x="276" y="97" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#9F1239">scikit-learn</text>
+  </g>
+  <g>
+    <rect x="368" y="68" width="95" height="44" rx="22" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+    <text x="415.5" y="97" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F766E">SQLite</text>
+  </g>
+  <g>
+    <rect x="477" y="68" width="136" height="44" rx="22" fill="#FDE9DC" stroke="#C2410C" stroke-width="1.5"/>
+    <text x="545" y="97" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#C2410C">PostgreSQL</text>
+  </g>
+  <g>
+    <rect x="627" y="68" width="95" height="44" rx="22" fill="#FDF1D6" stroke="#B45309" stroke-width="1.5"/>
+    <text x="674.5" y="97" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#B45309">Docker</text>
+  </g>
+  <g>
+    <rect x="736" y="68" width="85" height="44" rx="22" fill="#FCE7EC" stroke="#9F1239" stroke-width="1.5"/>
+    <text x="778.5" y="97" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#9F1239">React</text>
+  </g>
+  <g>
+    <rect x="835" y="68" width="116" height="44" rx="22" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+    <text x="893" y="97" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#0F766E">Supabase</text>
+  </g>
+  <g>
+    <rect x="965" y="68" width="65" height="44" rx="22" fill="#FDE9DC" stroke="#C2410C" stroke-width="1.5"/>
+    <text x="997.5" y="97" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#C2410C">Git</text>
+  </g>
+  <g clip-path="url(#pills)">
+    <rect x="-300" y="0" width="220" height="130" fill="url(#shine)">
+      <animate attributeName="x" from="-300" to="1300" dur="5s" begin="0.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
