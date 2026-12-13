@@ -1,10 +1,10 @@
-<img src="assets/hero.svg" alt="Dave Andrei Almia Gallo — BSCS student, AI engineering and backend" width="100%"/>
+<img src="assets/header.svg" alt="Dave Andrei Almia Gallo — AI Engineering and Backend" width="100%"/>
 
 Hi, I'm Dave, a BSCS student at OLFU College of Computer Studies in Quezon City, Philippines. I focus on AI engineering and backend development, and I build RAG applications, AI agents, and FastAPI backends in Python.
 
 Find me on my [personal site](https://davionnic.github.io/flyrank-backend-ai-engineer/) or on [LinkedIn](https://www.linkedin.com/in/dave-andrei-gallo-396233414/).
 
-<img src="assets/section-ai.svg" alt="AI and RAG projects" width="100%"/>
+## AI and RAG projects
 
 <table>
   <tr>
@@ -53,7 +53,7 @@ Find me on my [personal site](https://davionnic.github.io/flyrank-backend-ai-eng
   </tr>
 </table>
 
-<img src="assets/section-backend.svg" alt="Backend and FlyRank projects" width="100%"/>
+## Backend and FlyRank projects
 
 <table>
   <tr>
@@ -102,6 +102,27 @@ Find me on my [personal site](https://davionnic.github.io/flyrank-backend-ai-eng
   </tr>
 </table>
 
-<img src="assets/section-skills.svg" alt="Skills" width="100%"/>
+## Skills
 
-<img src="assets/skills.svg" alt="Skills: Python, FastAPI, LangChain, LlamaIndex, CrewAI, AutoGen, Streamlit, Chroma, Qdrant, Ollama, Groq, scikit-learn, SQLite, PostgreSQL, Docker, React, Supabase, Git" width="100%"/>
+<table>
+  <tr>
+    <td width="20%"><strong>Languages</strong></td>
+    <td><code>Python</code></td>
+  </tr>
+  <tr>
+    <td><strong>Backend</strong></td>
+    <td><code>FastAPI</code> <code>Supabase</code></td>
+  </tr>
+  <tr>
+    <td><strong>AI / ML</strong></td>
+    <td><code>LangChain</code> <code>LlamaIndex</code> <code>CrewAI</code> <code>AutoGen</code> <code>Groq</code> <code>Ollama</code> <code>scikit-learn</code></td>
+  </tr>
+  <tr>
+    <td><strong>Data</strong></td>
+    <td><code>SQLite</code> <code>PostgreSQL</code> <code>Chroma</code> <code>Qdrant</code></td>
+  </tr>
+  <tr>
+    <td><strong>Tools</strong></td>
+    <td><code>Docker</code> <code>Git</code> <code>Streamlit</code> <code>React</code></td>
+  </tr>
+</table>
