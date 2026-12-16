@@ -4,6 +4,23 @@ Hi, I'm Dave, a BSCS student at OLFU College of Computer Studies in Quezon City,
 
 Find me on my [personal site](https://davionnic.github.io/flyrank-backend-ai-engineer/) or on [LinkedIn](https://www.linkedin.com/in/dave-andrei-gallo-396233414/).
 
+## Flagship AI infrastructure
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Davionnic/aegisgate">AegisGate</a></h3>
+      <p>OpenAI-compatible AI gateway with two-tier semantic caching, reversible streaming PII vault, circuit-breaker failover, and a Dark-Ops control-plane UI.</p>
+      <p><sub>FastAPI · Async SQLAlchemy · React · TypeScript</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Davionnic/evalforge">evalforge</a></h3>
+      <p>LLM evaluation, benchmarking, and CI regression testing workbench with 11 pluggable graders and side-by-side run-diff analytics.</p>
+      <p><sub>FastAPI · SQLAlchemy · React · Typer CLI</sub></p>
+    </td>
+  </tr>
+</table>
+
 ## AI and RAG projects
 
 <table>
