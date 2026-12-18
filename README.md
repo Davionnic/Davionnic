@@ -14,6 +14,13 @@ Find me on my [personal site](https://davionnic.github.io/flyrank-backend-ai-eng
       <p><sub>FastAPI · Async SQLAlchemy · React · TypeScript</sub></p>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/Davionnic/chronograph">ChronoGraph</a></h3>
+      <p>Durable multi-agent DAG workflow orchestrator with event-sourced checkpoints, HITL approval gates, and 0ms time-travel state forking.</p>
+      <p><sub>FastAPI · WebSockets · Async SQLAlchemy · React · TypeScript</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/Davionnic/evalforge">evalforge</a></h3>
       <p>LLM evaluation, benchmarking, and CI regression testing workbench with 11 pluggable graders and side-by-side run-diff analytics.</p>
       <p><sub>FastAPI · SQLAlchemy · React · Typer CLI</sub></p>
